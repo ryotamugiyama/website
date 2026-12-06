@@ -30,7 +30,7 @@ Mugiyama, Ryota, Shin Okubo, Kota Toma, and Shigeki Matsuda. 2026. "[Family Poli
 
 Kwon, Aram\* and Ryota Mugiyama\*. 2026. "[Intergenerational Educational Mobility and Subjective Social Status in Japan](https://doi.org/10.1177/23780231261496592)." *Socius: Sociological Research for a Dynamic World*. 12:23780231261496592. \*Equal contribution.
 
-Mugiyama, Ryota and Kohei Toyonaga. 2026. "[Changing Regional University Availability and Inequality of Educational Opportunity in Japan](https://doi.org/10.1093/esr/jcag011)." *European Sociological Review.* Advance access. 
+Mugiyama, Ryota and Kohei Toyonaga. 2026. "[Changing Regional University Availability and Inequality of Educational Opportunity in Japan](https://doi.org/10.1093/esr/jcag011)." *European Sociological Review.* 42(2): 861--879.
 
 - Replication code is available on [OSF](https://osf.io/hnmwz).
 - [Press release (in Japanese)](https://www.univ.gakushuin.ac.jp/about/press/31762.html)
